@@ -10,7 +10,7 @@ const Hero = () => {
           <div className="hero-text">
             <h3 className="greeting">Hello, I'm</h3>
             <h1 className="name">DALJIT KAUR</h1>
-            <h2 className="title">WEB DEVELOPER</h2>
+            <h2 className="title">FRONTEND DEVELOPER</h2>
             <p className="bio">
               Passionate about building beautiful, interactive, and responsive web applications.
             </p>

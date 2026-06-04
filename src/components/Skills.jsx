@@ -3,8 +3,8 @@ import './Skills.css';
 
 const skillsData = [
   { name: 'HTML & CSS', level: 90 },
-  { name: 'JAVASCRIPT', level: 85 },
-  { name: 'PYTHON , DJANGO', level: 75 },
+  { name: 'JAVASCRIPT', level: 80 },
+  { name: 'PYTHON , DJANGO', level: 50 },
   { name: 'REACT , NODE.JS', level: 50 },
 ];
 

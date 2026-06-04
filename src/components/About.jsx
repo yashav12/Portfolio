@@ -13,7 +13,7 @@ const About = () => {
               To secure a challenging position in a reputable organization where I can apply my skills, gain hands-on experience, and continuously learn to contribute meaningfully to the company's success.
             </p>
             <p>
-              I am a passionate and dedicated final-year Computer Science Engineering student with a strong interest in Python, HTML, and CSS. I am eager to learn new technologies, improve my skills, contribute to the growth of the organization while developing my career in the field of web development.
+              I am a passionate and dedicated final-year Computer Science Engineering student with a strong interest in Html,Css and Javascript. I am eager to learn new technologies, improve my skills, contribute to the growth of the organization while developing my career in the field of web development.
             </p>
           </div>
           
